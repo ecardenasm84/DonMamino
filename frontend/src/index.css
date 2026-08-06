@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+:root {
+  --verde: #004437;
+  --dorado: #c99b45;
+  --crema: #fbf4e8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #fffaf2;
+  color: #0f2e2a;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.font-script {
+  font-family: "Brush Script MT", "Segoe Script", cursive;
+}
+
+.auth-side {
+  display: none;
+}
+
+.admin-sidebar {
+  display: none;
+}
+
+.admin-content {
+  min-height: 100vh;
+}
+
+.admin-topbar {
+  height: 72px;
+}
+
+.admin-sidebar-logo {
+  filter: brightness(0) invert(1);
+}
+
+@media (min-width: 1024px) {
+  .admin-sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 40;
+    display: flex;
+    width: 260px;
+    flex-direction: column;
+  }
+
+  .admin-content {
+    padding-left: 260px;
+  }
+}
+
+@media (min-width: 700px) {
+  .auth-side {
+    display: block;
+  }
+
+  .auth-login-card {
+    grid-template-columns: 43% 57%;
+  }
+
+  .auth-register-card {
+    grid-template-columns: 36% 64%;
+  }
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
